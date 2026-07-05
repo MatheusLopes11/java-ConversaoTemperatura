@@ -88,7 +88,7 @@ Durante o desenvolvimento deste projeto, pratiquei:
 Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/java-conversor-temperatura.git
+git clone https://github.com/MatheusLopes11/java-conversor-temperatura.git
 ```
 
 Acesse a pasta do projeto:
